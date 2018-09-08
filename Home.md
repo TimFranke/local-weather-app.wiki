@@ -1,5 +1,5 @@
 # Credit Goes To: 
-> Project Author is at https://github.com/duluca/local-weather-app/
+> Project Author is Doguhan Uluca at https://github.com/duluca/local-weather-app/
 > Book is _Angular 6 for Enterprise-Ready Web Applications_. You can get the book on http://AngularForEnterprise.com.
 
 # LocalCast Weather
