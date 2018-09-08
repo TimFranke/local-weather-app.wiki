@@ -3,7 +3,7 @@
 
 > Book is _Angular 6 for Enterprise-Ready Web Applications_. You can get the book on http://AngularForEnterprise.com.
 ***
-## This is my attempt at following the book to create the app.
+This is my attempt at following the book to create the app.
 ***
 # LocalCast Weather
 > Learn Angular, Angular Material, RxJS fundementals with LocalCast Weather using the Kanban method.
